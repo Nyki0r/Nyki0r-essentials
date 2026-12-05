@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "nyki0r_essentials",
+  "version": "${version}",
+  "name": "Nyki0r Essentials",
+  "description": "Eine Sammlung nützlicher Features, auswählbar in einem Hub-Menü. Feature 1: Drop Guard.",
+  "authors": ["Nyki0r"],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/nyki0r_essentials/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.nyki0r.essentials.client.NykiEssentialsClient"]
+  },
+  "mixins": [
+    { "config": "nyki0r_essentials.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
