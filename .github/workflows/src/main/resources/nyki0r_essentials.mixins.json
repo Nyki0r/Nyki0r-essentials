@@ -1,7 +1,0 @@
-{
-  "required": true,
-  "package": "dev.nyki0r.essentials.mixin",
-  "compatibilityLevel": "JAVA_21",
-  "client": ["LocalPlayerMixin", "MultiPlayerGameModeMixin"],
-  "injectors": { "defaultRequire": 1 }
-}
